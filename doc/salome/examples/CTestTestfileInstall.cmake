@@ -20,7 +20,7 @@
 INCLUDE(examples.set)
 
 SET(COMPONENT_NAME GHS3DPLUGIN)
-SET(SALOME_TEST_DRIVER "$ENV{KERNEL_ROOT_DIR}/bin/salome/appliskel/python_test_driver.py")
+SET(SALOME_TEST_DRIVER "$ENV{KERNEL_ROOT_DIR}/bin/salome/appli/python_test_driver.py")
 SET(TIMEOUT        300)
 
 
