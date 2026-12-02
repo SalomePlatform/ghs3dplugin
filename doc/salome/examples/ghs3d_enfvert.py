@@ -12,13 +12,13 @@
 
 import math
 
-from salome.kernel import salome
+import salome
 salome.salome_init()
 
 from salome.geom import geomBuilder
 geompy = geomBuilder.New()
 
-from salome.kernel import SMESH
+import SMESH
 from salome.smesh import smeshBuilder
 smesh =  smeshBuilder.New()
 

@@ -1545,7 +1545,7 @@ bool GHS3DPluginGUI_HypothesisCreator::checkParams(QString& msg) const
     try {
       h->SetOptionValue( name.toLatin1().constData(), value.toLatin1().constData() );
     }
-    catch ( const SALOME_CMOD::SALOME_Exception& ex )
+    catch ( const SALOME::SALOME_Exception& ex )
     {
       msg = ex.details.text.in();
       ok = false;
@@ -2025,7 +2025,7 @@ bool GHS3DPluginGUI_HypothesisCreator::storeParamsToHypo( const GHS3DHypothesisD
       ok = h->p_SetEnforcedMesh(theSource, elementType, enfMesh->name.c_str(), enfMesh->groupName.c_str());
     } // for
   } // try
-  catch ( const SALOME_CMOD::SALOME_Exception& ex )
+  catch ( const SALOME::SALOME_Exception& ex )
   {
     SalomeApp_Tools::QtCatchCorbaException( ex );
     ok = false;

@@ -104,29 +104,29 @@ module GHS3DPlugin
      * Maximal size of memory to be used by the algorithm (in Megabytes).
      * Negative value means not to use this option
      */
-    void SetMaximumMemory(in float MB) raises (SALOME_CMOD::SALOME_Exception);
+    void SetMaximumMemory(in float MB) raises (SALOME::SALOME_Exception);
     float GetMaximumMemory();
     /*!
      * Initial size of memory to be used by the algorithm (in Megabytes) in
      * automatic memory adjustment mode. Default is zero.
      * Negative value means not to use this option
      */
-    void SetInitialMemory(in float MB) raises (SALOME_CMOD::SALOME_Exception);
+    void SetInitialMemory(in float MB) raises (SALOME::SALOME_Exception);
     float GetInitialMemory();
     /*!
      * Optimization level: 0-none, 1-light, 2-medium, 3-strong. Default is medium
      */
-    void SetOptimizationLevel(in short level) raises (SALOME_CMOD::SALOME_Exception);
+    void SetOptimizationLevel(in short level) raises (SALOME::SALOME_Exception);
     short GetOptimizationLevel();
     /*!
      * Algorithm selection: 0-MGTetra HPC, 1-MGTetra
      */
-    void SetAlgorithm(in short level) raises (SALOME_CMOD::SALOME_Exception);
+    void SetAlgorithm(in short level) raises (SALOME::SALOME_Exception);
     short GetAlgorithm();
     /*!
      * Set use number of threads
      */
-    void SetUseNumOfThreads(in boolean setThread) raises (SALOME_CMOD::SALOME_Exception);
+    void SetUseNumOfThreads(in boolean setThread) raises (SALOME::SALOME_Exception);
     boolean GetUseNumOfThreads();
     /*!
      * Set number of threads to use
@@ -136,17 +136,17 @@ module GHS3DPlugin
      /*!
      * PThreadMode defined for MGTetra
      */
-    void SetPthreadMode(in short pThreadMode) raises (SALOME_CMOD::SALOME_Exception);
+    void SetPthreadMode(in short pThreadMode) raises (SALOME::SALOME_Exception);
     short GetPthreadMode();
      /*!
      * ParallelMode defined for MGTetra HPC
      */
-    void SetParallelMode(in short parallelMode) raises (SALOME_CMOD::SALOME_Exception);
+    void SetParallelMode(in short parallelMode) raises (SALOME::SALOME_Exception);
     short GetParallelMode();
     /*!
      * Path to working directory
      */
-    void SetWorkingDirectory(in string path) raises (SALOME_CMOD::SALOME_Exception);
+    void SetWorkingDirectory(in string path) raises (SALOME::SALOME_Exception);
     string GetWorkingDirectory();
     /*!
      * To keep working files or remove them. Log file remains in case of errors anyway.
@@ -208,14 +208,14 @@ module GHS3DPlugin
      * Set advanced option value
      */
     void SetOptionValue(in string optionName,
-                        in string optionValue) raises (SALOME_CMOD::SALOME_Exception);
-    string GetOptionValue(in string optionName) raises (SALOME_CMOD::SALOME_Exception);
+                        in string optionValue) raises (SALOME::SALOME_Exception);
+    string GetOptionValue(in string optionName) raises (SALOME::SALOME_Exception);
     void UnsetOption(in string optionName);
     /*!
      * Adds custom advanced option and its value
      */
     void SetAdvancedOption(in string optionsAndValues) // in a form "option_1 v1 option_2 v2'"
-      raises (SALOME_CMOD::SALOME_Exception);
+      raises (SALOME::SALOME_Exception);
     string GetAdvancedOption();
     void AddOption(in string optionName, in string optionValue);
     string GetOption(in string optionName);
@@ -234,22 +234,22 @@ module GHS3DPlugin
      * Set option values each in the form "option_name[:option_value][:option_type]".
      * Note: the method is mostly for interaction with GUI.
      */
-    void SetOptionValues(in string_array options) raises (SALOME_CMOD::SALOME_Exception);
+    void SetOptionValues(in string_array options) raises (SALOME::SALOME_Exception);
     void SetAdvancedOptionValues(in string_array options);
 
     /*!
      * To set an enforced vertex
      */
-    boolean SetEnforcedVertex(in double x, in double y, in double z, in double size) raises (SALOME_CMOD::SALOME_Exception);
-    boolean SetEnforcedVertexNamed(in double x, in double y, in double z, in double size, in string vertexName) raises (SALOME_CMOD::SALOME_Exception);
-    boolean SetEnforcedVertexWithGroup(in double x, in double y, in double z, in double size, in string groupName) raises (SALOME_CMOD::SALOME_Exception);
-    boolean SetEnforcedVertexNamedWithGroup(in double x, in double y, in double z, in double size, in string vertexName, in string groupName) raises (SALOME_CMOD::SALOME_Exception);
-    boolean SetEnforcedVertexGeom(in GEOM::GEOM_Object theVertex, in double size) raises (SALOME_CMOD::SALOME_Exception);
-    boolean SetEnforcedVertexGeomWithGroup(in GEOM::GEOM_Object theVertex, in double size, in string groupName) raises (SALOME_CMOD::SALOME_Exception);
-    double GetEnforcedVertex(in double x, in double y, in double z) raises (SALOME_CMOD::SALOME_Exception);
-    double GetEnforcedVertexGeom(in GEOM::GEOM_Object theVertex) raises (SALOME_CMOD::SALOME_Exception);
-    boolean RemoveEnforcedVertex(in double x, in double y, in double z) raises (SALOME_CMOD::SALOME_Exception);
-    boolean RemoveEnforcedVertexGeom(in GEOM::GEOM_Object theVertex) raises (SALOME_CMOD::SALOME_Exception);
+    boolean SetEnforcedVertex(in double x, in double y, in double z, in double size) raises (SALOME::SALOME_Exception);
+    boolean SetEnforcedVertexNamed(in double x, in double y, in double z, in double size, in string vertexName) raises (SALOME::SALOME_Exception);
+    boolean SetEnforcedVertexWithGroup(in double x, in double y, in double z, in double size, in string groupName) raises (SALOME::SALOME_Exception);
+    boolean SetEnforcedVertexNamedWithGroup(in double x, in double y, in double z, in double size, in string vertexName, in string groupName) raises (SALOME::SALOME_Exception);
+    boolean SetEnforcedVertexGeom(in GEOM::GEOM_Object theVertex, in double size) raises (SALOME::SALOME_Exception);
+    boolean SetEnforcedVertexGeomWithGroup(in GEOM::GEOM_Object theVertex, in double size, in string groupName) raises (SALOME::SALOME_Exception);
+    double GetEnforcedVertex(in double x, in double y, in double z) raises (SALOME::SALOME_Exception);
+    double GetEnforcedVertexGeom(in GEOM::GEOM_Object theVertex) raises (SALOME::SALOME_Exception);
+    boolean RemoveEnforcedVertex(in double x, in double y, in double z) raises (SALOME::SALOME_Exception);
+    boolean RemoveEnforcedVertexGeom(in GEOM::GEOM_Object theVertex) raises (SALOME::SALOME_Exception);
     GHS3DEnforcedVertexList GetEnforcedVertices();
     void ClearEnforcedVertices();
    /*!
@@ -257,14 +257,14 @@ module GHS3DPlugin
     */
     boolean p_SetEnforcedVertex(in double size, in double x, in double y, in double z,
                              in string theVertexName, in string theVertexEntry, in string groupName,
-                             in boolean isCompound) raises (SALOME_CMOD::SALOME_Exception);
+                             in boolean isCompound) raises (SALOME::SALOME_Exception);
     
-    boolean SetEnforcedMesh(in SMESH::SMESH_IDSource theSource, in SMESH::ElementType elementType) raises (SALOME_CMOD::SALOME_Exception);
-    boolean SetEnforcedMeshWithGroup(in SMESH::SMESH_IDSource theSource, in SMESH::ElementType elementType, in string groupName) raises (SALOME_CMOD::SALOME_Exception);
+    boolean SetEnforcedMesh(in SMESH::SMESH_IDSource theSource, in SMESH::ElementType elementType) raises (SALOME::SALOME_Exception);
+    boolean SetEnforcedMeshWithGroup(in SMESH::SMESH_IDSource theSource, in SMESH::ElementType elementType, in string groupName) raises (SALOME::SALOME_Exception);
     
     /* OBSOLETE FUNCTIONS */
-    boolean SetEnforcedMeshSize(in SMESH::SMESH_IDSource theSource, in SMESH::ElementType elementType, in double size) raises (SALOME_CMOD::SALOME_Exception);
-    boolean SetEnforcedMeshSizeWithGroup(in SMESH::SMESH_IDSource theSource, in SMESH::ElementType elementType, in double size, in string groupName) raises (SALOME_CMOD::SALOME_Exception);
+    boolean SetEnforcedMeshSize(in SMESH::SMESH_IDSource theSource, in SMESH::ElementType elementType, in double size) raises (SALOME::SALOME_Exception);
+    boolean SetEnforcedMeshSizeWithGroup(in SMESH::SMESH_IDSource theSource, in SMESH::ElementType elementType, in double size, in string groupName) raises (SALOME::SALOME_Exception);
     /* OBSOLETE FUNCTIONS */
     
     GHS3DEnforcedMeshList GetEnforcedMeshes();
@@ -273,7 +273,7 @@ module GHS3DPlugin
    /*!
     * Set/get/unset an enforced vertex (private method for GUI)
     */
-    boolean p_SetEnforcedMesh(in SMESH::SMESH_IDSource theSource, in SMESH::ElementType elementType, in string name, in string groupName) raises (SALOME_CMOD::SALOME_Exception);
+    boolean p_SetEnforcedMesh(in SMESH::SMESH_IDSource theSource, in SMESH::ElementType elementType, in string name, in string groupName) raises (SALOME::SALOME_Exception);
 
     // GUI methods
     double GetMaxSizeDefault();

@@ -28,8 +28,7 @@ from salome.smesh.smeshBuilder import AssureGeomPublished
 # import GHS3DPlugin module if possible
 noGHS3DPlugin = 0
 try:
-    from salome.kernel import GHS3DPlugin
-    from salome.kernel import GHS3DPlugin__POA
+    import GHS3DPlugin
 except ImportError:
     noGHS3DPlugin = 1
     pass
